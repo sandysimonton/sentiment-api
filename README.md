@@ -5,7 +5,7 @@ A set of locally runnable sentiment analysis pipelines driven by user input thro
 ## Features
 
 - Real-time sentiment analysis using HuggingFace Transformers
-- Inference via online and offline models
+- Inference via online and offline models (deployable to air-gapped networks)
 - Flask API for easy integration
 - Deployed locally via Python
 
